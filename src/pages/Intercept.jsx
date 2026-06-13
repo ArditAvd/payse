@@ -236,9 +236,9 @@ export default function Intercept() {
           </div>
 
           <p className="mt-4 text-center text-[11px] leading-relaxed text-ink-faint">
-            Payse is an awareness layer, not a payment processor. We don’t see your
-            card details — we just add a transparency step before the merchant’s own
-            checkout. The choice is always yours.
+            Here, Payse is acting as a companion — it doesn’t process this payment. We
+            don’t see your card details; we just add a transparency step before the
+            store’s own checkout. The choice is always yours.
           </p>
         </div>
       </main>

@@ -5,7 +5,7 @@ import { demoProduct } from '../data/products'
 const points = [
   {
     title: 'Appears right before payment',
-    text: 'Payse shows up as a calm awareness step between “Buy Now” and the real checkout.',
+    text: 'Payse builds a calm transparency step into the checkout, right before the charge.',
   },
   {
     title: 'Product & brand transparency',

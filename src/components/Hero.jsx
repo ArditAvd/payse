@@ -13,7 +13,7 @@ export default function Hero({ onDemo }) {
         <div className="animate-fade-up">
           <span className="inline-flex items-center gap-2 rounded-full border border-sage-200 bg-white/70 px-3.5 py-1.5 text-xs font-semibold text-sage-700">
             <span className="h-1.5 w-1.5 rounded-full bg-sage-500" />
-            A trust &amp; awareness layer before checkout
+            A conscious checkout, powered by Stripe
           </span>
 
           <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-ink text-balance sm:text-5xl lg:text-6xl">
@@ -40,7 +40,7 @@ export default function Hero({ onDemo }) {
 
           <div className="mt-8 flex items-center gap-6 text-sm text-ink-faint">
             <span className="inline-flex items-center gap-2">
-              <Check /> Not a payment processor
+              <Check /> Built on Stripe
             </span>
             <span className="inline-flex items-center gap-2">
               <Check /> Information, not pressure

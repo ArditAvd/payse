@@ -11,7 +11,7 @@ Everything you need to generate the deck in Claude.ai. **How to use:**
 
 ## ▶ PROMPT (paste this into Claude.ai)
 
-> Design a polished 8-slide investor/hackathon pitch deck for **Payse** as a single
+> Design a polished 9-slide investor/hackathon pitch deck for **Payse** as a single
 > self-contained **HTML artifact** (16:9 slides, arrow-key navigation, one slide per
 > screen, clean typography). Use the brand system and slide-by-slide content below.
 > I've attached real product screenshots — place the relevant screenshot on its slide,
@@ -24,8 +24,8 @@ Everything you need to generate the deck in Claude.ai. **How to use:**
 
 ## Brand system
 
-- **Name:** Payse — *"pay + pause."* A calm transparency layer that appears between
-  "Buy Now" and the payment page. **Not** a payment processor.
+- **Name:** Payse — *"pay + pause."* A conscious checkout built on **Stripe's SDK** that
+  adds a transparency step before the charge.
 - **Tagline:** *Know what your money supports — before you pay.*
 - **Logo:** a rounded square in deep sage green with a beige **pause mark** (two vertical
   rounded bars), or the letter **P**. Wordmark "Payse".
@@ -51,7 +51,7 @@ and offers a better option**, then lets the user choose.
 **Slide 1 — Title**
 - Logo + "Payse"
 - Tagline: *Know what your money supports — before you pay.*
-- Sub: *A calm transparency layer between "Buy Now" and the payment page.*
+- Sub: *A conscious checkout — powered by Stripe, with a transparency step built in.*
 
 **Slide 2 — Problem** — heading: *Conscious spending breaks down at checkout.*
 - 🤲 The intention is there — people want to spend in line with their values.
@@ -59,31 +59,36 @@ and offers a better option**, then lets the user choose.
 - ⏱️ Research comes too late — the info exists, it's just never there when it matters.
 
 **Slide 3 — Solution** — heading: *One transparency step, exactly when it matters.*
-- Payse appears right before payment (not a processor). Shows where a product comes from,
-  who owns it, and a simple concern level.
+- Payse is a full checkout built on **Stripe's SDK** — with a transparency step before
+  the charge. Shows where a product comes from, who owns it, and a simple concern level.
 - Visual: 3-step flow → **Buy Now → Payse awareness step → Pay or switch.**
 
 **Slide 4 — Awareness (use `03-awareness.png`)** — heading: *See it, right at checkout.*
 - Brand, origin, parent company, and a community concern level (Low / Medium / High) with
   reasoning + a confidence level.
 
-**Slide 5 — The alternative (use `04-alternative.png`)** — heading: *Don't just flag it — offer a better option.*
+**Slide 5 — Agentic AI (built slide, no screenshot)** — heading: *It researches every brand in real time.*
+- A Payse AI agent investigates the product on the fly: identify the product & brand →
+  **trace the ownership tree (brand → parent → umbrella / ultimate owner)** → gather public
+  filings, news & community reports → summarize a concern level and suggest an alternative.
+- Visual: the agent's steps on the left; an ownership tree on the right tracing a brand up
+  to its umbrella owner. Tag: "Autonomous · runs at checkout · cites its sources."
+
+**Slide 6 — The alternative (use `04-alternative.png`)** — heading: *Don't just flag it — offer a better option.*
 - A warning alone leaves people stuck. When there's a concern, Payse suggests an ethical,
-  local, or Muslim-owned alternative, one tap away. *(This is the key differentiator —
-  awareness → action, and a discovery channel for values-aligned brands.)*
+  local, or Muslim-owned alternative, one tap away. *(Key differentiator — awareness →
+  action, and a discovery channel for values-aligned brands.)*
 
-**Slide 6 — Checkout (use `05-checkout.png`)** — heading: *Continue to a calm, on-brand checkout.*
-- One clean flow from awareness to payment to a confirmed order.
+**Slide 7 — Checkout (use `05-checkout.png`)** — heading: *Continue to a calm, on-brand checkout.*
+- A real payment, powered by **Stripe's SDK**, with the awareness step built in.
 
-**Slide 7 — Why it matters** — heading: *Information, then choice.*
+**Slide 8 — Why it matters** — heading: *Information, then choice.*
 - Payse doesn't block purchases or judge anyone. Three pillars:
   **Informs** (clear, sourced context) · **Respects** (never pressures or shames) ·
   **Empowers** (the shopper always decides).
 
-**Slide 8 — Close**
-- Big line: *"I wish I'd known" → "I knew, and I had a better option."*
-- Tagline: *Payse — know what your money supports, before you pay.*
-- CTA: Try the live demo.
+**Slide 9 — Close**
+- One big line only: *Payse — know what your money supports, before you pay.*
 
 *(Optional extra slides if you want them: Market/audience, Business model — alternative
 brands pay for placement / merchant SaaS, Roadmap.)*
@@ -114,9 +119,10 @@ research it, you've already paid.
 **Insight (0:20):** The information exists — ownership data, community reports. The problem
 is *timing*. It's never in front of you right before you pay. Payse fixes the timing.
 
-**What it is (0:38):** Payse is a lightweight awareness layer between "Buy Now" and the
-payment page. Not a payment processor — one calm screen showing where a product comes from,
-who owns it, and a simple concern level: Low, Medium, or High, with the reasoning.
+**What it is (0:38):** Payse is a conscious checkout built on Stripe's SDK — with a
+transparency step before the charge. One calm screen shows where a product comes from, who
+owns it, and a simple concern level: Low, Medium, or High, with the reasoning. Behind it, an
+AI agent researches each brand in real time, tracing it up to its umbrella owner.
 
 **The alternative (1:00):** What makes Payse more than a warning label: whenever there's a
 concern, it offers a **better alternative** right there — ethical, local, or Muslim-owned —

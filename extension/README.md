@@ -1,9 +1,9 @@
 # Payse — Chrome Extension
 
-The awareness layer, everywhere. While the web app is the *manual* way to check a
-product, this extension makes the Payse step **automatic**: whenever any site
-hands you off to Stripe, it first sends you to the Payse app so you can review
-before you pay.
+An optional companion to the Payse checkout. Payse itself is a conscious checkout built
+on Stripe's SDK — but this extension brings the same transparency step to *other* stores:
+whenever any site hands you off to Stripe, it first shows you the Payse awareness step so
+you can review before you pay, then hands you back to that store's own checkout.
 
 ## How it works
 

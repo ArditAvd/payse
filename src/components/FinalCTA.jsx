@@ -21,7 +21,7 @@ export default function FinalCTA({ onDemo }) {
           </Button>
         </div>
         <p className="mt-5 text-sm text-ink-faint">
-          No sign-up needed · Payse is an awareness layer, not a payment processor.
+          No sign-up needed · A conscious checkout, powered by Stripe.
         </p>
       </div>
     </Section>

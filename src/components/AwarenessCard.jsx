@@ -104,7 +104,7 @@ export default function AwarenessCard({
         )}
 
         <p className="mt-4 text-center text-[11px] leading-relaxed text-ink-faint">
-          Payse is an awareness layer, not a payment processor. Information is
+          Payse is a conscious checkout, powered by Stripe. The transparency above is
           based on publicly available data and community reports.
         </p>
       </div>

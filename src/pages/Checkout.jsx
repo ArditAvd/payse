@@ -297,11 +297,11 @@ export default function Checkout() {
                     <rect x="4" y="10" width="16" height="11" rx="2" stroke="currentColor" strokeWidth="1.6" />
                     <path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" strokeWidth="1.6" />
                   </svg>
-                  Secured checkout, powered by
-                  <span className="font-bold text-sage-700">Payse</span>
+                  Payments secured by
+                  <span className="font-bold text-sage-700">Stripe</span>
                 </div>
                 <p className="mt-2 text-center text-[11px] text-ink-faint">
-                  This is a mock checkout for the Payse demo. No real card is charged.
+                  Built on Stripe’s SDK · test mode for this demo, so no real card is charged.
                 </p>
               </form>
             </div>

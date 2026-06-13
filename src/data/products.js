@@ -1,4 +1,4 @@
-// Rich demo catalog for the Payse awareness layer.
+// Rich demo catalog for Payse.
 //
 // Wording is intentionally measured throughout: "community concern", "reported",
 // "confidence level", "publicly available information", "review before purchasing".

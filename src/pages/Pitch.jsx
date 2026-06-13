@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import AwarenessCard from '../components/AwarenessCard'
-import Button from '../components/ui/Button'
 import { demoProduct, alternativeProduct } from '../data/products'
 
 /* ----------------------------------------------------------------------- */
@@ -94,7 +93,7 @@ const slides = [
         Know what your money supports — before you pay.
       </p>
       <p className="mt-6 max-w-xl text-ink-faint">
-        A calm transparency layer that sits between “Buy Now” and the payment page.
+        A conscious checkout — powered by Stripe, with a transparency step built in.
       </p>
     </div>
   ),
@@ -130,8 +129,9 @@ const slides = [
         One transparency step, exactly when it matters.
       </h2>
       <p className="mx-auto mt-5 max-w-2xl text-lg text-ink-soft">
-        Payse appears right before payment — not a processor, just a calm screen that
-        shows where a product comes from, who owns it, and a simple concern level.
+        Payse is a full checkout built on <span className="font-semibold text-ink">Stripe’s
+        SDK</span> — with a transparency step before the charge: where a product comes
+        from, who owns it, and a simple concern level.
       </p>
       <div className="mt-12 flex items-center justify-center gap-3 sm:gap-5">
         {['Buy Now', 'Payse awareness step', 'Pay or switch'].map((label, i) => (
@@ -172,7 +172,89 @@ const slides = [
     </div>
   ),
 
-  // 5 — The alternative (awareness -> action)
+  // 5 — Agentic AI engine (traces brands + umbrella companies)
+  () => (
+    <div className="mx-auto w-full max-w-5xl">
+      <div className="text-center">
+        <Eyebrow>Powered by agentic AI</Eyebrow>
+        <h2 className="mt-5 font-display text-4xl font-bold tracking-tight text-ink sm:text-5xl">
+          It researches every brand in real time.
+        </h2>
+        <p className="mx-auto mt-4 max-w-2xl text-lg text-ink-soft">
+          When you reach checkout, a Payse agent investigates the product on the fly —
+          tracing who really owns the brand, all the way up the corporate tree.
+        </p>
+      </div>
+
+      <div className="mt-8 grid items-stretch gap-6 lg:grid-cols-2">
+        {/* The agent loop */}
+        <div className="rounded-3xl border border-sand-200 bg-white p-6 shadow-soft">
+          <p className="text-xs font-semibold uppercase tracking-wider text-sage-700">
+            The agent, step by step
+          </p>
+          <ol className="mt-4 space-y-3">
+            {[
+              ['🔎', 'Identify the product & brand', 'from the checkout context'],
+              ['🧭', 'Trace the ownership tree', 'brand → parent → umbrella owner'],
+              ['📚', 'Gather public signals', 'filings, news & community reports'],
+              ['⚖️', 'Summarize & recommend', 'a concern level, plus a better alternative'],
+            ].map(([icon, title, sub], idx) => (
+              <li key={title} className="flex items-start gap-3">
+                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-sage-100 text-base">
+                  {icon}
+                </span>
+                <div>
+                  <p className="font-display text-sm font-bold text-ink">
+                    {idx + 1}. {title}
+                  </p>
+                  <p className="text-xs text-ink-soft">{sub}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-5 inline-flex items-center gap-2 rounded-full bg-sand-100 px-3 py-1 text-[11px] font-medium text-ink-faint">
+            Autonomous · runs at checkout · cites its sources
+          </p>
+        </div>
+
+        {/* Ownership tree */}
+        <div className="rounded-3xl border border-sand-200 bg-white p-6 shadow-soft">
+          <p className="text-xs font-semibold uppercase tracking-wider text-sage-700">
+            Following the money, all the way up
+          </p>
+          <div className="mt-5 flex flex-col items-center">
+            {[
+              ['🛒', 'Premium Coffee Pack', 'Product', false],
+              ['☕', 'ExampleBrand', 'Brand', false],
+              ['🏢', 'Example Holdings', 'Parent company', false],
+              ['🌐', 'Global parent group', 'Umbrella / ultimate owner', true],
+            ].map(([icon, name, role, top], idx, arr) => (
+              <div key={name} className="flex w-full flex-col items-center">
+                <div
+                  className={`flex w-full max-w-xs items-center gap-3 rounded-2xl px-4 py-3 ${
+                    top ? 'bg-sage-600' : 'border border-sand-200 bg-sand-50'
+                  }`}
+                >
+                  <span className="text-xl">{icon}</span>
+                  <div className="text-left">
+                    <p className={`font-display text-sm font-bold ${top ? 'text-white' : 'text-ink'}`}>
+                      {name}
+                    </p>
+                    <p className={`text-[11px] ${top ? 'text-sage-50/80' : 'text-ink-faint'}`}>
+                      {role}
+                    </p>
+                  </div>
+                </div>
+                {idx < arr.length - 1 && <span className="my-1 text-lg text-sage-400">↓</span>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  ),
+
+  // 6 — The alternative (awareness -> action)
   () => (
     <div className="mx-auto w-full max-w-5xl text-center">
       <Eyebrow>Awareness → action</Eyebrow>
@@ -203,6 +285,11 @@ const slides = [
         <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
           Continue to a calm, on-brand checkout.
         </h2>
+        <p className="mx-auto mt-3 max-w-2xl text-ink-soft">
+          A real payment, powered by{' '}
+          <span className="font-semibold text-ink">Stripe’s SDK</span> — with the
+          awareness step built right in.
+        </p>
       </div>
       <LivePage route="/pay/premium-coffee-pack" urlLabel="payse.app — secure checkout" active={active} />
     </div>
@@ -234,34 +321,28 @@ const slides = [
     </div>
   ),
 
-  // 8 — Close
+  // 9 — Close
   () => (
     <div className="flex flex-col items-center text-center pattern-grid">
       <span className="grid h-16 w-16 place-items-center rounded-2xl bg-sage-600 text-2xl font-bold text-white shadow-card">
         P
       </span>
-      <h2 className="mt-7 max-w-3xl text-balance font-display text-5xl font-extrabold tracking-tight text-ink sm:text-6xl">
-        “I wish I’d known” → “I knew, and I had a better option.”
-      </h2>
-      <p className="mt-6 font-display text-2xl font-semibold text-sage-700">
+      <h2 className="mt-10 max-w-5xl text-balance font-display text-6xl font-extrabold leading-[1.05] tracking-tight text-ink sm:text-7xl lg:text-8xl">
         Payse — know what your money supports, before you pay.
-      </p>
-      <div className="mt-8 flex gap-3">
-        <Button as={Link} to="/demo" size="lg">
-          Try the live demo
-        </Button>
-        <Button as={Link} to="/" size="lg" variant="secondary">
-          Home
-        </Button>
-      </div>
+      </h2>
     </div>
   ),
 ]
 
 export default function Pitch() {
-  const [i, setI] = useState(0)
-  const rootRef = useRef(null)
   const total = slides.length
+  const [params] = useSearchParams()
+  // Optional deep-link: /#/pitch?slide=5 jumps straight to a slide.
+  const [i, setI] = useState(() => {
+    const n = parseInt(params.get('slide'), 10)
+    return Number.isFinite(n) ? Math.min(total - 1, Math.max(0, n - 1)) : 0
+  })
+  const rootRef = useRef(null)
 
   const go = useCallback(
     (dir) => setI((prev) => Math.min(total - 1, Math.max(0, prev + dir))),

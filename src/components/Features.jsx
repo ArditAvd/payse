@@ -23,8 +23,8 @@ const features = [
     ),
   },
   {
-    title: 'Payment Redirect',
-    text: 'Once the user agrees, Payse hands off cleanly to the merchant’s real payment page.',
+    title: 'Stripe-powered Payments',
+    text: 'Once you continue, payment is taken securely through Stripe’s SDK — Payse never touches raw card data.',
     icon: (
       <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
     ),
@@ -50,7 +50,7 @@ export default function Features() {
     <Section id="features" className="bg-white">
       <SectionHeading
         eyebrow="Features"
-        title="Everything the awareness layer brings together"
+        title="Everything Payse brings together"
         subtitle="Built to be light for merchants, clear for shoppers, and honest by design."
       />
 

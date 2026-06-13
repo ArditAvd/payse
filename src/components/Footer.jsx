@@ -11,7 +11,7 @@ export default function Footer() {
               <span className="font-display text-lg font-bold text-ink">Payse</span>
             </div>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              A trust and awareness layer before checkout. Know what your money supports
+              A conscious checkout, powered by Stripe. Know what your money supports
               before you pay.
             </p>
           </div>
@@ -28,10 +28,10 @@ export default function Footer() {
 
         <div className="mt-10 border-t border-sand-200 pt-6">
           <p className="text-xs leading-relaxed text-ink-faint">
-            Payse is a hackathon demo. It is not a payment processor and does not
-            process real payments. Information shown is illustrative, based on publicly
-            available data and community reports, and presented with a confidence level
-            rather than as an absolute claim.
+            Payse is a hackathon demo. Payments are handled by Stripe’s SDK in test
+            mode, so no real card is charged. Information shown is illustrative, based on
+            publicly available data and community reports, and presented with a
+            confidence level rather than as an absolute claim.
           </p>
           <p className="mt-3 text-xs text-ink-faint">
             © {new Date().getFullYear()} Payse. Built for conscious, intentional spending.

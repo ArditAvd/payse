@@ -2,7 +2,7 @@
 
 > **Know what your money supports before you pay.**
 
-A minimalist Islamic **payment-awareness layer** that sits *before* the real checkout — a Stripe/Lemon Squeezy-style wrapper. Payse isn't a payment processor; it's a calm transparency step between "Buy Now" and payment, showing where a product comes from, who owns it, and whether there are community concerns.
+A minimalist Islamic **conscious checkout**, built on **Stripe's SDK** — a Stripe/Lemon Squeezy-style wrapper that adds a calm transparency step before the charge, showing where a product comes from, who owns it, and whether there are community concerns. Behind it, an AI agent researches each brand in real time, tracing it up through its parent and umbrella companies.
 
 This repository is a **hackathon MVP**: a polished, mobile-responsive landing page plus an interactive demo of the awareness card.
 
