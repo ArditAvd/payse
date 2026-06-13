@@ -262,16 +262,34 @@ const slides = [
         Don’t just flag it — offer a better option.
       </h2>
       <p className="mx-auto mt-4 max-w-2xl text-lg text-ink-soft">
-        A warning alone leaves people stuck. So when there’s a concern, Payse suggests an
-        ethical, local, or Muslim-owned alternative — one tap away.
+        A warning alone leaves people stuck. One tap on “See a similar option” swaps the
+        original for an ethical, local, or Muslim-owned pick.
       </p>
-      <div className="mt-9 flex flex-col items-center justify-center gap-5 lg:flex-row lg:items-stretch lg:gap-7">
-        <div className="origin-top scale-90">
-          <AwarenessCard product={demoProduct} showActions={false} />
+      <div className="mt-4 flex flex-col items-center justify-center gap-2 lg:flex-row lg:items-start lg:gap-6">
+        {/* BEFORE — original product, with the button you tap */}
+        <div className="flex flex-col items-center">
+          <span className="mb-3 inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">
+            Before · tap “See a similar option”
+          </span>
+          <div style={{ zoom: 0.72 }}>
+            <AwarenessCard product={demoProduct} onContinue={() => {}} onAlternative={() => {}} />
+          </div>
         </div>
-        <div className="flex items-center justify-center text-3xl text-sage-500">→</div>
-        <div className="origin-top scale-90">
-          <AwarenessCard product={alternativeProduct} showActions={false} />
+
+        {/* the tap */}
+        <div className="flex flex-col items-center pt-10 text-sage-500">
+          <span className="text-2xl">👆</span>
+          <span className="text-3xl">→</span>
+        </div>
+
+        {/* AFTER — the alternative it swaps to */}
+        <div className="flex flex-col items-center">
+          <span className="mb-3 inline-flex items-center gap-1.5 rounded-full bg-sage-100 px-3 py-1 text-xs font-semibold text-sage-700">
+            After · a cleaner option
+          </span>
+          <div style={{ zoom: 0.72 }}>
+            <AwarenessCard product={alternativeProduct} showActions={false} />
+          </div>
         </div>
       </div>
     </div>
