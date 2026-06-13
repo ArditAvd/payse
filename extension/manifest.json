@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Payse — Awareness before checkout",
+  "version": "0.1.0",
+  "description": "Whenever a store sends you to Stripe, Payse first shows a transparency step — know what your money supports before you pay.",
+  "permissions": ["webNavigation", "tabs", "storage"],
+  "host_permissions": [
+    "*://checkout.stripe.com/*",
+    "*://buy.stripe.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Payse",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

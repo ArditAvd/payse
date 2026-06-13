@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-sand-50 text-ink font-sans antialiased;
+  }
+  ::selection {
+    @apply bg-sage-200 text-ink;
+  }
+}
+
+@layer utilities {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-6;
+  }
+  /* Subtle Islamic-inspired geometric texture, kept very faint */
+  .pattern-grid {
+    background-image: radial-gradient(circle at 1px 1px, rgba(58, 104, 67, 0.08) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
